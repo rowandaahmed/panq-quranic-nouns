@@ -1,0 +1,117 @@
+sha256 777d0cc8f24f4c17d07ad83a522056fe7ebd5c83dbbae86161f1fdc95aaca900 rows 157676
+word-level join  N=29783 chi2=10894.63 df=198 V=0.1824 sparse=89/228
+nominal stems 27754 | without a role 111
+stem role, submitted 12 roles  N=24111 chi2=9006.15 df=176 V=0.1843 sparse=77/204
+MAIN  N=27308 shape=(13, 21) chi2=12880.04 df=240 V=0.1983 sparse=76/273
+cells significant after Holm: 112 of 273
+verses 6236 distinct 6054
+permutation: max null chi2 349.4, mean 248.5, p=0.00020
+V 95% CI over distinct verses: 0.1958-0.2050
+
+Role shares
+Syntactic_Role
+PREP_OBJ         0.245
+OBJ              0.169
+GEN_CONS         0.123
+AGNT             0.078
+CONJ_N           0.070
+PRED             0.046
+SUBJ             0.043
+ADJ              0.041
+SUBJ_COP_PART    0.028
+CIRCUM           0.020
+PART_COP_PRED    0.019
+V_COP_PRED       0.019
+SUBJ_DELA        0.017
+COGN             0.014
+SUBJ_COP_V       0.013
+APPOS            0.012
+VOC              0.012
+PASS_SUBJ        0.010
+ADV_TIME         0.009
+ACC_SPECIF       0.007
+SUBJ_NEG_CAT     0.004
+
+Category totals
+m
+GERUND               4108
+GERUND_MEEM           122
+GERUND_OTHER          123
+NOUN_ABSTRACT        6293
+NOUN_ACTIVE_PART     3137
+NOUN_CONCRETE        8069
+NOUN_FIVE             160
+NOUN_NUM              381
+NOUN_PASSIVE_PART     499
+NOUN_PROP            3461
+NOUN_PROP_FOREIGN     616
+NOUN_RELATIVE         124
+NOUN_TIME_PLACE       215
+
+Top 20 by adjusted residual
+         category          role    n  row_total     P  P_role  lift  lift_lo  lift_hi  form_lo  form_hi  adj_resid  holm_p
+NOUN_PASSIVE_PART           ADJ  177        499 0.355   0.041 8.649    7.616    9.738    5.590   13.055     35.661     0.0
+ NOUN_ACTIVE_PART           ADJ  458       3137 0.146   0.041 3.560    3.291    3.830    2.355    5.144     31.515     0.0
+        NOUN_PROP SUBJ_COP_PART  371       3461 0.107   0.028 3.872    3.548    4.180    0.328    4.442     30.509     0.0
+           GERUND          COGN  259       4108 0.063   0.014 4.603    4.276    4.929    3.451    6.122     29.527     0.0
+ NOUN_ACTIVE_PART    V_COP_PRED  263       3137 0.084   0.019 4.369    3.975    4.757    3.201    5.766     28.055     0.0
+ NOUN_ACTIVE_PART          PRED  425       3137 0.135   0.046 2.934    2.690    3.189    2.269    3.801     25.332     0.0
+ NOUN_ACTIVE_PART        CIRCUM  250       3137 0.080   0.020 3.907    3.539    4.271    2.542    5.640     24.974     0.0
+    NOUN_ABSTRACT      ADV_TIME  222       6293 0.035   0.009 3.823    3.625    4.026    2.492    5.110     24.636     0.0
+        NOUN_PROP          AGNT  593       3461 0.171   0.078 2.206    2.056    2.363    0.580    2.408     22.032     0.0
+        NOUN_PROP      GEN_CONS  784       3461 0.227   0.123 1.849    1.731    1.972    1.251    3.164     19.967     0.0
+    NOUN_ABSTRACT      PREP_OBJ 2074       6293 0.330   0.245 1.343    1.301    1.384    1.171    1.508     17.683     0.0
+ NOUN_ACTIVE_PART PART_COP_PRED  189       3137 0.060   0.019 3.110    2.711    3.506    2.256    4.327     17.656     0.0
+    NOUN_CONCRETE           VOC  242       8069 0.030   0.012 2.423    2.249    2.601    0.961    3.112     17.050     0.0
+         NOUN_NUM           ADJ   80        381 0.210   0.041 5.120    4.108    6.228    1.017   10.285     16.747     0.0
+NOUN_PROP_FOREIGN           VOC   52        616 0.084   0.012 6.820    5.179    8.622    2.546   17.628     16.357     0.0
+        NOUN_PROP          SUBJ  328       3461 0.095   0.043 2.203    2.009    2.405    0.205    2.494     16.053     0.0
+    NOUN_CONCRETE        CONJ_N  856       8069 0.106   0.070 1.514    1.424    1.601    1.115    2.011     15.108     0.0
+         NOUN_NUM      ADV_TIME   27        381 0.071   0.009 7.679    5.050   10.531    2.347   29.560     12.671     0.0
+      GERUND_MEEM     SUBJ_DELA   18        122 0.148   0.017 8.572    5.127   12.721    1.429   16.992     11.093     0.0
+NOUN_PASSIVE_PART    V_COP_PRED   43        499 0.086   0.019 4.491    3.251    5.752    2.708    7.183     11.008     0.0
+
+Genitive column
+         category     role    n  row_total     P  P_role  lift  lift_lo  lift_hi  form_lo  form_hi  adj_resid  holm_p
+        NOUN_PROP GEN_CONS  784       3461 0.227   0.123 1.849    1.731    1.972    1.251    3.164     19.967     0.0
+NOUN_PROP_FOREIGN GEN_CONS  160        616 0.260   0.123 2.120    1.823    2.408    1.227    3.380     10.505     0.0
+  NOUN_TIME_PLACE GEN_CONS   32        215 0.149   0.123 1.215    0.860    1.595    0.470    2.035      1.181     1.0
+    NOUN_CONCRETE GEN_CONS 1014       8069 0.126   0.123 1.026    0.968    1.079    0.781    1.286      1.024     1.0
+     GERUND_OTHER GEN_CONS   16        123 0.130   0.123 1.062    0.587    1.578    0.091    2.528      0.256     1.0
+        NOUN_FIVE GEN_CONS   19        160 0.119   0.123 0.969    0.552    1.456    0.164    2.031     -0.146     1.0
+      GERUND_MEEM GEN_CONS   14        122 0.115   0.123 0.937    0.489    1.451    0.307    1.928     -0.262     1.0
+         NOUN_NUM GEN_CONS   43        381 0.113   0.123 0.921    0.661    1.199    0.438    1.572     -0.580     1.0
+    NOUN_RELATIVE GEN_CONS    9        124 0.073   0.123 0.592    0.236    1.022    0.154    1.437     -1.700     1.0
+NOUN_PASSIVE_PART GEN_CONS   24        499 0.048   0.123 0.393    0.245    0.562    0.216    0.631     -5.118     0.0
+    NOUN_ABSTRACT GEN_CONS  646       6293 0.103   0.123 0.838    0.771    0.914    0.574    1.190     -5.481     0.0
+           GERUND GEN_CONS  393       4108 0.096   0.123 0.781    0.704    0.860    0.594    1.023     -5.696     0.0
+ NOUN_ACTIVE_PART GEN_CONS  192       3137 0.061   0.123 0.500    0.433    0.567    0.360    0.698    -11.134     0.0
+
+distinct verses only  N=26956 chi2=12813.97 df=240 V=0.1990
+
+divine name tokens in main table 2687 | without it N=24621 chi2=10255.83 df=240 V=0.1863
+proper nouns without it, lift:
+Syntactic_Role
+PREP_OBJ         0.38
+OBJ              0.34
+GEN_CONS         2.17
+AGNT             0.95
+CONJ_N           0.70
+PRED             3.96
+SUBJ             0.41
+ADJ              1.76
+SUBJ_COP_PART    0.81
+CIRCUM           0.17
+PART_COP_PRED    4.80
+V_COP_PRED       0.00
+SUBJ_DELA        0.00
+COGN             0.00
+SUBJ_COP_V       0.46
+APPOS            3.29
+VOC              1.69
+PASS_SUBJ        0.24
+ADV_TIME         0.00
+ACC_SPECIF       0.00
+SUBJ_NEG_CAT     0.00
+robust pairs (n>=15, Holm<.05, both intervals above 1): 27 | below 1: 51
+role prediction, baseline vs category: accuracy 0.245 vs 0.261; bits per token 3.559 vs 3.299
