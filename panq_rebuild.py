@@ -74,7 +74,8 @@ say("verses", len(text), "distinct", gid.nunique())
 mi = pd.Categorical(s.m, t.index).codes.astype(int); si = pd.Categorical(s.Syntactic_Role, t.columns).codes.astype(int)
 R, C = A.shape
 # Permutation: tokens at the same position of identical verses form one slot and get one permuted
-# role; slots are shuffled among slots of equal multiplicity, so repeats always move together.
+# role; slots are shuffled among slots of equal multiplicity, so identically annotated
+# repeats move together (copies annotated differently form separate slots).
 slot = pd.DataFrame({"g": s.g.values, "pos": s.Word_No.astype(int).values,
                      "k": s.groupby(["Sura_No", "Verse_No", "Word_No"]).cumcount().values, "m": mi, "s": si})
 u = slot.groupby(["g", "pos", "k", "m", "s"]).size().reset_index(name="w")
