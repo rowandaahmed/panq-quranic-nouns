@@ -38,7 +38,7 @@ fig, ax = plt.subplots(figsize=(7.4, 4.9)); im = ax.imshow(Z.values, cmap=cm, vm
 for i in range(Z.shape[0]):
     for k in range(Z.shape[1]):
         if S.values[i, k]:
-            v = Z.values[i, k]; ax.text(k, i, f"{v:.0f}", ha="center", va="center", fontsize=6.5, color="white" if abs(v) > 13 else INK)
+            v = Z.values[i, k]; ax.text(k, i, f"{v:+.0f}".replace("-", "−"), ha="center", va="center", fontsize=6.5, color="white" if abs(v) > 13 else INK)
 ax.set_xticks(range(Z.shape[1]), [ROLE[c] for c in Z.columns], rotation=55, ha="right", rotation_mode="anchor", fontsize=6.8)
 ax.set_yticks(range(Z.shape[0]), [CAT[i] for i in order], fontsize=7.5); ax.tick_params(length=0)
 ax.set_xticks(np.arange(-.5, Z.shape[1]), minor=True); ax.set_yticks(np.arange(-.5, Z.shape[0]), minor=True)
